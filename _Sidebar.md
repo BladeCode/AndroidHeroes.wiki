@@ -1,5 +1,6 @@
 AndroidHeroes
- * [[Home|主页]]  
+ * [[Home|Home]]  
+
 Unit
  * [[UnitOne|UnitOne]]
  * [[UnitTwo|UnitTwo]]
@@ -14,5 +15,6 @@ Unit
  * [[UnitTen|UnitTen]]
  * [[UnitEleven|UnitEleven]]
  * [[UnitTwelve|UnitTwelve]]
- * [[UnitThirteen|UnitThirteen]]
+ * [[UnitThirteen|UnitThirteen]]  
+
 Summary
