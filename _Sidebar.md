@@ -1,5 +1,5 @@
 AndroidHeroes
- * [[Home|home]]
+ * [[Home|主页]]  
 Unit
  * [[UnitOne|UnitOne]]
  * [[UnitTwo|UnitTwo]]
