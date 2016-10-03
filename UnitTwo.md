@@ -21,7 +21,7 @@ Android Debug Bridge version 1.0.36
 * 删除应用  
 `adb remount` (重新挂载系统分区，使系统分区重新可写)   
 `adb shell`  
-`cd system/app`
+`cd system/app`  
 `rm *.apk`    (卸载应用)  
 * 从手机获取文件  
 `adb pull <remote> <local>(如：adb push /system/temp/ D:\file.txt)`
@@ -33,7 +33,7 @@ Android Debug Bridge version 1.0.36
 `adb shell pm list packages -f`
 * 查看运行状态  
 比如：列出Activity的运行状态,同时过滤“tencent”关键字  
-`adb shell dumpsys`
+`adb shell dumpsys`  
 `dumpsys activity activities | grep "tencent"`
 * 录制屏幕  
 默认180s，存储在SD卡  
